@@ -1,0 +1,50 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Cache
+.cache/
+cache/
+artifacts/
+typechain-types/
+
+# Environment
+.env
+.env.local
+.env.production
+.env.development
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Hardhat
+artifacts/
+cache/
+coverage/
+node_modules/
+
+# Firebase
+.firebase/
+firebase-debug.log
+
+# Misc
+*.pem

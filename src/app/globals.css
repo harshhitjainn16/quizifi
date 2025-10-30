@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 47% 11%;
+    --foreground: 210 40% 98%;
+  }
+
+  * {
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+
+  body {
+    background: linear-gradient(to bottom right, rgb(2 6 23), rgb(23 37 84), rgb(15 23 42));
+    color: rgb(248 250 252);
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl;
+  }
+
+  .glow-border {
+    @apply border-2 border-primary-500/50 shadow-[0_0_15px_rgba(14,165,233,0.3)];
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 bg-gradient-to-r from-primary-600 to-primary-500 
+           hover:from-primary-500 hover:to-primary-400 
+           text-white font-semibold rounded-xl 
+           transition-all duration-300 
+           hover:shadow-lg hover:shadow-primary-500/50
+           active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-white/10 hover:bg-white/20 
+           text-white font-semibold rounded-xl 
+           border border-white/20
+           transition-all duration-300 
+           active:scale-95;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary-400 via-accent-purple to-accent-pink 
+           bg-clip-text text-transparent;
+  }
+}
